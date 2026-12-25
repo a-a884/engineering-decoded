@@ -270,13 +270,20 @@
     .j-strip { margin: 0 1.5rem 3.5rem; flex-direction: column; padding: 2rem 1.75rem; gap: 1.5rem; }
     footer { padding: 1.25rem 1.5rem; flex-direction: column; gap: 0.4rem; text-align: center; }
   }
+
+  .nav-toggle { display: none; background: none; border: 1px solid var(--border-s); border-radius: 8px; padding: 0.35rem 0.75rem; font: 500 13px 'DM Sans', sans-serif; color: var(--text); cursor: pointer; }
+  @media (max-width: 768px) {
+    .nav-toggle { display: inline-block; }
+    .nav-links.open { display: flex; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: flex-start; gap: 1rem; padding: 1.25rem 1.5rem; background: var(--bg); border-bottom: 1px solid var(--border); box-shadow: 0 12px 24px rgba(0,0,0,0.08); }
+  }
 </style>
 </head>
 <body>
 
 <nav id="mainNav">
   <a href="index.html" class="logo">Engineering <span>Decoded</span></a>
-  <div class="nav-links">
+  <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
+  <div class="nav-links" id="navLinks">
     <a href="branches.html">Branches</a>
     <a href="requirements.html">Requirements</a>
     <a href="resources.html">Resources</a>
@@ -323,7 +330,7 @@
   </div>
 
   <div class="scroll-hint"><span>Scroll</span><div class="scroll-bar"></div></div>
-  <div class="hero-ref">Engineering Decoded — 2025</div>
+  <div class="hero-ref">Engineering Decoded — 2026</div>
 </section>
 
 <!-- ── STATS BAND ──────────────────────────────────────────────── -->
@@ -480,7 +487,7 @@
   <div class="jl">
     <div class="eyebrow">From the founder</div>
     <h2>Why I built this</h2>
-    <p>I'm a Grade 11 student trying to figure out whether mechanical engineering is right for me. I couldn't find one place that had everything I needed — so I started building it.</p>
+    <p>I'm a Grade 12 student trying to figure out whether mechanical engineering is right for me. I couldn't find one place that had everything I needed — so I started building it.</p>
   </div>
   <div class="jr">
     <a href="journal.html">Read the full story <span class="btn-icon">→</span></a>
@@ -502,6 +509,15 @@
     entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } });
   }, { threshold: 0.1, rootMargin: '0px 0px -32px 0px' });
   document.querySelectorAll('[data-r]').forEach(el => io.observe(el));
+</script>
+<script>
+  (function () {
+    var btn = document.querySelector('.nav-toggle'), links = document.getElementById('navLinks');
+    function set(open) { links.classList.toggle('open', open); btn.setAttribute('aria-expanded', open); btn.textContent = open ? 'Close' : 'Menu'; }
+    btn.addEventListener('click', function () { set(!links.classList.contains('open')); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+    links.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
+  })();
 </script>
 </body>
 </html>
