@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Branches of Engineering — Engineering Decoded</title>
-<meta name="description" content="What mechanical, civil, electrical, chemical, aerospace and software engineers do, with courses, career paths, salaries and Canadian universities.">
+<meta name="description" content="What mechanical, civil, electrical, chemical, aerospace, software, environmental, mechatronics and biomedical engineers do, with courses, career paths, salaries and Canadian universities.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
 <style>
@@ -220,7 +220,7 @@
 <!-- PAGE BANNER -->
 <div class="page-banner">
   <div class="banner-inner">
-    <div class="page-eyebrow">🔩 6 branches covered</div>
+    <div class="page-eyebrow">🔩 9 branches covered</div>
     <h1>The branches of<br><em>engineering, decoded.</em></h1>
     <p>Not sure which branch is for you? Read through each one — pay attention to which problems actually sound interesting to you, not just which career sounds impressive.</p>
   </div>
@@ -233,6 +233,9 @@
   <a class="pill" onclick="openBranch('chemical')">🧪 Chemical</a>
   <a class="pill" onclick="openBranch('aerospace')">✈ Aerospace</a>
   <a class="pill" onclick="openBranch('software')">💻 Software</a>
+  <a class="pill" onclick="openBranch('environmental')">🌿 Environmental</a>
+  <a class="pill" onclick="openBranch('mechatronics')">🦾 Mechatronics</a>
+  <a class="pill" onclick="openBranch('biomedical')">🧬 Biomedical</a>
 </div>
 
 <div class="divider"></div>
@@ -524,10 +527,74 @@
       </div>
     </div>
 
-    <!-- COMING SOON -->
-    <div class="coming-soon-card" data-r><div class="cs-icon">🌿</div><div class="cs-text"><h4>Environmental Engineering — coming soon</h4><p>Water systems, climate, remediation. Being written now.</p></div></div>
-    <div class="coming-soon-card" data-r><div class="cs-icon">🦾</div><div class="cs-text"><h4>Mechatronics Engineering — coming soon</h4><p>The crossover between mechanical, electrical, and software.</p></div></div>
-    <div class="coming-soon-card" data-r><div class="cs-icon">🧬</div><div class="cs-text"><h4>Biomedical Engineering — coming soon</h4><p>Engineering applied to medicine and the human body.</p></div></div>
+    <!-- ENVIRONMENTAL -->
+    <div class="branch-card" id="environmental" data-r>
+      <div class="branch-inner">
+        <div class="branch-vis"><div class="branch-vis-inner" style="background: linear-gradient(135deg, #0d160b 0%, #1d2e14 100%);"><div class="branch-vis-label"><div class="bvl-tag">07 — Sustainability</div><div class="bvl-name">Environmental Engineering</div></div></div></div>
+        <div class="branch-header" onclick="toggleBranch('environmental')">
+          <div class="branch-icon" style="background:#EAF3DE; color:#3B6D11;">🌿</div>
+          <div class="branch-header-text"><div class="branch-name">Environmental Engineering</div><div class="branch-tagline">Protecting water, air and land.</div></div>
+          <div class="branch-tags"><span class="tag" style="background:#EAF3DE; color:#3B6D11;">Sustainability</span></div>
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </div>
+        <div class="branch-body">
+          <p class="branch-overview">Environmental engineers design ways to keep people and ecosystems safe: treating drinking water and wastewater, cleaning up contaminated sites, managing waste and cutting pollution. It overlaps heavily with civil and chemical engineering.</p>
+          <div class="info-grid">
+            <div class="info-box"><div class="info-box-label">Day to day</div><ul><li>Designing water and wastewater treatment</li><li>Sampling soil, water and air</li><li>Modelling how pollutants move</li><li>Preparing environmental assessments</li><li>Visiting sites</li></ul></div>
+            <div class="info-box"><div class="info-box-label">First &amp; second year courses</div><ul><li>Chemistry</li><li>Biology</li><li>Fluid Mechanics</li><li>Environmental Engineering Fundamentals</li><li>Hydrology</li><li>Calculus &amp</li><li> Statistics</li></ul></div>
+            <div class="info-box"><div class="info-box-label">Career paths</div><ul><li>Water resources engineer</li><li>Wastewater treatment engineer</li><li>Site remediation engineer</li><li>Air quality specialist</li><li>Environmental consultant</li></ul></div>
+            <div class="info-box"><div class="info-box-label">Salary in Canada (2026)</div><div class="salary-range">$67K – $150K+</div><div class="salary-note">Job Bank range for environmental engineers, who are grouped with civil engineers. The median is about $101K across all experience levels.</div></div>
+          </div>
+          <div class="info-box"><div class="info-box-label">Strong Canadian universities</div><div class="unis-row"><span class="uni-chip">University of Waterloo</span><span class="uni-chip">University of Guelph</span><span class="uni-chip">Carleton</span><span class="uni-chip">UBC</span></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MECHATRONICS -->
+    <div class="branch-card" id="mechatronics" data-r>
+      <div class="branch-inner">
+        <div class="branch-vis"><div class="branch-vis-inner" style="background: linear-gradient(135deg, #0b1220 0%, #172a42 100%);"><div class="branch-vis-label"><div class="bvl-tag">08 — Interdisciplinary</div><div class="bvl-name">Mechatronics Engineering</div></div></div></div>
+        <div class="branch-header" onclick="toggleBranch('mechatronics')">
+          <div class="branch-icon" style="background:#E6F1FB; color:#185FA5;">🦾</div>
+          <div class="branch-header-text"><div class="branch-name">Mechatronics Engineering</div><div class="branch-tagline">Where mechanical, electrical and software meet.</div></div>
+          <div class="branch-tags"><span class="tag" style="background:#E6F1FB; color:#185FA5;">Interdisciplinary</span></div>
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </div>
+        <div class="branch-body">
+          <p class="branch-overview">Mechatronics engineers build machines that sense, decide and move, such as robots, automated production lines and vehicle control systems. You learn some of mechanical, electrical and software engineering, so it suits people who do not want to pick just one.</p>
+          <div class="info-grid">
+            <div class="info-box"><div class="info-box-label">Day to day</div><ul><li>Designing mechanisms and circuits together</li><li>Programming microcontrollers</li><li>Tuning control systems</li><li>Integrating sensors and motors</li><li>Testing and debugging prototypes</li></ul></div>
+            <div class="info-box"><div class="info-box-label">First &amp; second year courses</div><ul><li>Statics &amp</li><li> Dynamics</li><li>Circuits</li><li>Programming</li><li>Digital Logic</li><li>Sensors &amp</li><li> Actuators</li><li>Calculus &amp</li><li> Linear Algebra</li></ul></div>
+            <div class="info-box"><div class="info-box-label">Career paths</div><ul><li>Robotics engineer</li><li>Automation engineer</li><li>Controls engineer</li><li>Embedded systems engineer</li><li>Automotive systems engineer</li></ul></div>
+            <div class="info-box"><div class="info-box-label">Salary in Canada (2026)</div><div class="salary-range">$62K – $151K+</div><div class="salary-note">Uses the Job Bank range for mechanical engineers, not a mechatronics-specific figure.</div></div>
+          </div>
+          <div class="info-box"><div class="info-box-label">Strong Canadian universities</div><div class="unis-row"><span class="uni-chip">University of Waterloo</span><span class="uni-chip">McMaster</span><span class="uni-chip">Western</span><span class="uni-chip">Ontario Tech</span><span class="uni-chip">Queen's</span></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BIOMEDICAL -->
+    <div class="branch-card" id="biomedical" data-r>
+      <div class="branch-inner">
+        <div class="branch-vis"><div class="branch-vis-inner" style="background: linear-gradient(135deg, #1a0c10 0%, #34151d 100%);"><div class="branch-vis-label"><div class="bvl-tag">09 — Health focus</div><div class="bvl-name">Biomedical Engineering</div></div></div></div>
+        <div class="branch-header" onclick="toggleBranch('biomedical')">
+          <div class="branch-icon" style="background:#FDE8E8; color:#9B1C1C;">🧬</div>
+          <div class="branch-header-text"><div class="branch-name">Biomedical Engineering</div><div class="branch-tagline">Engineering applied to medicine and the human body.</div></div>
+          <div class="branch-tags"><span class="tag" style="background:#FDE8E8; color:#9B1C1C;">Health focus</span></div>
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </div>
+        <div class="branch-body">
+          <p class="branch-overview">Biomedical engineers design medical devices and systems, including imaging equipment, prosthetics, implants and monitoring devices. You study biology alongside engineering, and many graduates continue to graduate or professional school.</p>
+          <div class="info-grid">
+            <div class="info-box"><div class="info-box-label">Day to day</div><ul><li>Designing and testing medical devices</li><li>Analyzing biological signals and data</li><li>Working with clinicians</li><li>Documenting for regulatory approval</li><li>Running lab experiments</li></ul></div>
+            <div class="info-box"><div class="info-box-label">First &amp; second year courses</div><ul><li>Biology &amp</li><li> Physiology</li><li>Chemistry</li><li>Circuits</li><li>Mechanics</li><li>Programming</li><li>Calculus &amp</li><li> Statistics</li></ul></div>
+            <div class="info-box"><div class="info-box-label">Career paths</div><ul><li>Medical device engineer</li><li>Clinical engineer</li><li>Rehabilitation and prosthetics engineer</li><li>Imaging systems engineer</li><li>Regulatory affairs specialist</li></ul></div>
+            <div class="info-box"><div class="info-box-label">Salary in Canada (2026)</div><div class="salary-range">$58K – $171K+</div><div class="salary-note">Job Bank range for biomedical engineers across all experience levels. The median is about $104K.</div></div>
+          </div>
+          <div class="info-box"><div class="info-box-label">Strong Canadian universities</div><div class="unis-row"><span class="uni-chip">University of Waterloo</span><span class="uni-chip">McMaster</span><span class="uni-chip">UBC</span><span class="uni-chip">Toronto Metropolitan</span><span class="uni-chip">U of T (via Engineering Science)</span></div></div>
+        </div>
+      </div>
+    </div>
   </div>
 
 </div>
