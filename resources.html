@@ -203,6 +203,15 @@
     .nav-toggle { display: inline-block; }
     .nav-links.open { display: flex; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: flex-start; gap: 1rem; padding: 1.25rem 1.5rem; background: var(--bg); border-bottom: 1px solid var(--border); box-shadow: 0 12px 24px rgba(0,0,0,0.08); }
   }
+
+  .tabs { display: flex; gap: 1.75rem; padding: 1.5rem 3rem 0; border-bottom: 1px solid var(--border); }
+  .tab { font-size: 14px; font-weight: 500; color: var(--text-2); text-decoration: none; padding-bottom: 0.7rem; border-bottom: 2px solid transparent; }
+  .tab.active { color: var(--green); border-bottom-color: var(--green); }
+  [hidden] { display: none !important; }
+  .grade-intro { font-size: 14px; color: var(--text-2); margin-bottom: 1.25rem; }
+  .grade-more { font-size: 13px; margin-top: 0.9rem; }
+  .grade-more a { color: var(--green); }
+  @media (max-width: 900px) { .tabs { padding: 1rem 1.5rem 0; } }
 </style>
 </head>
 <body>
@@ -227,6 +236,8 @@
   </div>
 </div>
 
+<div class="tabs"><a href="#all" class="tab active">All resources</a><a href="#by-grade" class="tab">By grade</a></div>
+
 <div class="section-nav">
   <a href="#exploring" class="pill">Just exploring</a>
   <a href="#youtube" class="pill">YouTube</a>
@@ -238,7 +249,7 @@
 
 <div class="divider"></div>
 
-<div class="content-wrap">
+<div class="content-wrap" id="all">
 
   <!-- JUST EXPLORING -->
   <div class="section-block" id="exploring" data-r>
@@ -270,6 +281,7 @@
     <div class="resource-grid">
       <a href="https://www.youtube.com/@TheOrganicChemistryTutor" target="_blank" class="rcard"><div class="rcard-inner"><div class="rc-badge" style="background:#EAF3EC; color:#2D6A4F;">📐</div><div class="rc-body"><div class="rc-name">Organic Chemistry Tutor</div><div class="rc-desc">The gold standard for worked examples. Walks through hundreds of practice problems step by step — calculus, algebra, trig, chemistry equations. Also covers physics. Invaluable.</div></div><span class="rc-tag tag-all">All subjects</span></div></a>
       <a href="https://www.youtube.com/@3blue1brown" target="_blank" class="rcard"><div class="rcard-inner"><div class="rc-badge" style="background:#EAF3EC; color:#2D6A4F;">🎨</div><div class="rc-body"><div class="rc-name">3Blue1Brown</div><div class="rc-desc">Grant Sanderson uses stunning visual animations to explain calculus, linear algebra, and differential equations. Not for cramming — for building real intuition about why math works.</div></div><span class="rc-tag tag-all">Intuition</span></div></a>
+      <a href="https://www.youtube.com/@Mr_Cioffi" target="_blank" class="rcard"><div class="rcard-inner"><div class="rc-badge" style="background:#EAF3EC; color:#2D6A4F;">🎓</div><div class="rc-body"><div class="rc-name">Mr. Cioffi</div><div class="rc-desc">A Toronto math teacher with lesson playlists that follow Ontario courses from Grade 9 up to Calculus and Vectors. I found him personally very helpful.</div></div><span class="rc-tag tag-all">Gr 9–12 Math</span></div></a>
       <a href="https://www.youtube.com/@ProfessorLeonard" target="_blank" class="rcard"><div class="rcard-inner"><div class="rc-badge" style="background:#EAF3EC; color:#2D6A4F;">🎓</div><div class="rc-body"><div class="rc-name">Professor Leonard</div><div class="rc-desc">Complete Calculus 1, 2, 3, and Differential Equations lecture series filmed in actual classroom settings. Each lecture is 1–3 hours. Students call this "the channel that got me through university calculus."</div></div><span class="rc-tag tag-all">Full courses</span></div></a>
       <a href="https://www.youtube.com/@patrickjmt" target="_blank" class="rcard"><div class="rcard-inner"><div class="rc-badge" style="background:#EAF3EC; color:#2D6A4F;">⚡</div><div class="rc-body"><div class="rc-name">PatrickJMT</div><div class="rc-desc">Short, no-nonsense videos on specific calculus and algebra topics. Great when you need a 5-minute explanation before a problem set — focused and efficient.</div></div><span class="rc-tag tag-all">Quick hits</span></div></a>
       <a href="https://www.youtube.com/@blackpenredpen" target="_blank" class="rcard"><div class="rcard-inner"><div class="rc-badge" style="background:#EAF3EC; color:#2D6A4F;">✏</div><div class="rc-body"><div class="rc-name">BlackPenRedPen</div><div class="rc-desc">Chaotic energy but incredibly effective. Solves calculus problems rapid-fire with commentary that sticks in your head. Particularly good for tricky integrals and derivatives.</div></div><span class="rc-tag tag-all">Practice</span></div></a>
@@ -463,6 +475,44 @@
 
 </div>
 
+<div class="content-wrap" id="by-grade" hidden>
+<p class="grade-intro">A suggested starting point for each year. Use whatever helps, in any order.</p>
+<div class="section-block"><div class="section-head"><h2>Grade 9</h2></div><p class="grade-intro">Get comfortable with math and find out what you enjoy.</p><div class="resource-grid">
+<a href="https://www.youtube.com/@Mr_Cioffi" target="_blank" class="rcard"><div class="rcard-inner"><div class="rc-badge" style="background:#EAF3EC; color:#2D6A4F;">🎓</div><div class="rc-body"><div class="rc-name">Mr. Cioffi</div><div class="rc-desc">A Toronto math teacher with lesson playlists that follow Ontario courses from Grade 9 up to Calculus and Vectors. I found him personally very helpful.</div></div><span class="rc-tag tag-all">Gr 9–12 Math</span></div></a>
+<a href="https://www.youtube.com/@khanacademy" target="_blank" class="rcard"><div class="rcard-inner"><div class="rc-badge" style="background:#EAF3EC; color:#2D6A4F;">🏫</div><div class="rc-body"><div class="rc-name">Khan Academy</div><div class="rc-desc">Full structured courses in calculus, linear algebra, statistics, and more. Progress tracking, practice questions, and a clean interface. Best starting point if you're learning a topic completely from scratch.</div></div><span class="rc-tag tag-all">Structured</span></div></a>
+<a href="https://www.tinkercad.com" target="_blank" class="rcard"><div class="rcard-inner"><div class="rc-badge" style="background:#FAEEDA; color:#854F0B;">🟦</div><div class="rc-body"><div class="rc-name">Tinkercad</div><div class="rc-desc">Autodesk's beginner-friendly browser-based tool. Simple drag-and-drop interface. If CAD feels intimidating, start here first before moving to Onshape.</div></div><span class="rc-tag tag-tool">Free</span></div></a>
+<a href="https://www.youtube.com/@PracticalEngineeringChannel" target="_blank" class="rcard"><div class="rcard-inner"><div class="rc-badge" style="background:#EAF3DE; color:#3B6D11;">🏗</div><div class="rc-body"><div class="rc-name">Practical Engineering</div><div class="rc-desc">Civil engineering through real infrastructure projects — bridges, dams, roads. Grady Hillhouse makes it genuinely interesting — one of the best channels for understanding what civil engineers actually do.</div></div><span class="rc-tag tag-civil">Civil</span></div></a>
+<a href="https://www.youtube.com/@StuffMadeHere" target="_blank" class="rcard"><div class="rcard-inner"><div class="rc-badge" style="background:#EAF3EC; color:#2D6A4F;">🔧</div><div class="rc-body"><div class="rc-name">Stuff Made Here</div><div class="rc-desc">A mechanical engineer who builds wild real-world projects. Entertaining and genuinely teaches you how engineers think through hard problems.</div></div><span class="rc-tag tag-mech">Mech</span></div></a>
+</div></div>
+<div class="section-block"><div class="section-head"><h2>Grade 10</h2></div><p class="grade-intro">Keep math strong and try physics, chemistry and CAD.</p><div class="resource-grid">
+<a href="https://www.youtube.com/@Mr_Cioffi" target="_blank" class="rcard"><div class="rcard-inner"><div class="rc-badge" style="background:#EAF3EC; color:#2D6A4F;">🎓</div><div class="rc-body"><div class="rc-name">Mr. Cioffi</div><div class="rc-desc">A Toronto math teacher with lesson playlists that follow Ontario courses from Grade 9 up to Calculus and Vectors. I found him personally very helpful.</div></div><span class="rc-tag tag-all">Gr 9–12 Math</span></div></a>
+<a href="https://www.youtube.com/@crashcourse" target="_blank" class="rcard"><div class="rcard-inner"><div class="rc-badge" style="background:#E6F1FB; color:#185FA5;">💫</div><div class="rc-body"><div class="rc-name">Crash Course Physics</div><div class="rc-desc">Hank Green walks through an entire physics curriculum in ~50 episodes — mechanics, electricity, magnetism, waves, and modern physics. Good for getting the big picture fast.</div></div><span class="rc-tag tag-all">Full overview</span></div></a>
+<a href="https://www.youtube.com/@crashcourse" target="_blank" class="rcard"><div class="rcard-inner"><div class="rc-badge" style="background:#EEEDFE; color:#534AB7;">📚</div><div class="rc-body"><div class="rc-name">Crash Course Chemistry</div><div class="rc-desc">Hank Green covers the entire high school and intro university chemistry syllabus in ~50 episodes. Good structured overview of stoichiometry, equilibrium, thermochemistry, and organic chemistry.</div></div><span class="rc-tag tag-chem">Full course</span></div></a>
+<a href="https://www.onshape.com/en/products/free" target="_blank" class="rcard"><div class="rcard-inner"><div class="rc-badge" style="background:#FAEEDA; color:#854F0B;">☁</div><div class="rc-body"><div class="rc-name">Onshape — Free Plan ⭐ Start here</div><div class="rc-desc">Cloud-based, runs in your browser on any device — Mac included, no installation. Professional-grade tools for parts, assemblies, and drawings. The free plan is made for students.</div></div><span class="rc-tag tag-tool">Free</span></div></a>
+<a href="https://www.youtube.com/@RealEngineering" target="_blank" class="rcard"><div class="rcard-inner"><div class="rc-badge" style="background:#E6F1FB; color:#185FA5;">🌍</div><div class="rc-body"><div class="rc-name">Real Engineering</div><div class="rc-desc">Covers aerospace, renewable energy, infrastructure, and more with detailed storytelling. Good for understanding how engineering shapes the world across disciplines.</div></div><span class="rc-tag tag-all">All branches</span></div></a>
+</div></div>
+<div class="section-block"><div class="section-head"><h2>Grade 11</h2></div><p class="grade-intro">Functions, physics and chemistry start to matter for Grade 12.</p><div class="resource-grid">
+<a href="https://www.youtube.com/@Mr_Cioffi" target="_blank" class="rcard"><div class="rcard-inner"><div class="rc-badge" style="background:#EAF3EC; color:#2D6A4F;">🎓</div><div class="rc-body"><div class="rc-name">Mr. Cioffi</div><div class="rc-desc">A Toronto math teacher with lesson playlists that follow Ontario courses from Grade 9 up to Calculus and Vectors. I found him personally very helpful.</div></div><span class="rc-tag tag-all">Gr 9–12 Math</span></div></a>
+<a href="https://www.youtube.com/@TheOrganicChemistryTutor" target="_blank" class="rcard"><div class="rcard-inner"><div class="rc-badge" style="background:#EAF3EC; color:#2D6A4F;">📐</div><div class="rc-body"><div class="rc-name">Organic Chemistry Tutor</div><div class="rc-desc">The gold standard for worked examples. Walks through hundreds of practice problems step by step — calculus, algebra, trig, chemistry equations. Also covers physics. Invaluable.</div></div><span class="rc-tag tag-all">All subjects</span></div></a>
+<a href="https://www.youtube.com/@MinutePhysics" target="_blank" class="rcard"><div class="rcard-inner"><div class="rc-badge" style="background:#E6F1FB; color:#185FA5;">⏱</div><div class="rc-body"><div class="rc-name">MinutePhysics</div><div class="rc-desc">Explains physics ideas in under 2 minutes with simple stick-figure animations. Perfect for quick concept reviews before exams or getting a fast overview of an unfamiliar topic.</div></div><span class="rc-tag tag-all">Quick review</span></div></a>
+<a href="https://www.youtube.com/@EngineeringMindset" target="_blank" class="rcard"><div class="rcard-inner"><div class="rc-badge" style="background:#FAEEDA; color:#854F0B;">🏭</div><div class="rc-body"><div class="rc-name">The Engineering Mindset</div><div class="rc-desc">Paul Evans uses beautiful animations to explain electrical engineering, HVAC, motors, and heat pumps. Very visual and beginner-friendly — great for real-world electrical and mechanical systems.</div></div><span class="rc-tag tag-all">Elec / Mech</span></div></a>
+<a href="https://www.onshape.com/en/products/free" target="_blank" class="rcard"><div class="rcard-inner"><div class="rc-badge" style="background:#FAEEDA; color:#854F0B;">☁</div><div class="rc-body"><div class="rc-name">Onshape — Free Plan ⭐ Start here</div><div class="rc-desc">Cloud-based, runs in your browser on any device — Mac included, no installation. Professional-grade tools for parts, assemblies, and drawings. The free plan is made for students.</div></div><span class="rc-tag tag-tool">Free</span></div></a>
+</div></div>
+<div class="section-block"><div class="section-head"><h2>Grade 12</h2></div><p class="grade-intro">Focus on the courses universities require.</p><div class="resource-grid">
+<a href="https://www.youtube.com/@Mr_Cioffi" target="_blank" class="rcard"><div class="rcard-inner"><div class="rc-badge" style="background:#EAF3EC; color:#2D6A4F;">🎓</div><div class="rc-body"><div class="rc-name">Mr. Cioffi</div><div class="rc-desc">A Toronto math teacher with lesson playlists that follow Ontario courses from Grade 9 up to Calculus and Vectors. I found him personally very helpful.</div></div><span class="rc-tag tag-all">Gr 9–12 Math</span></div></a>
+<a href="https://www.youtube.com/@TheOrganicChemistryTutor" target="_blank" class="rcard"><div class="rcard-inner"><div class="rc-badge" style="background:#EAF3EC; color:#2D6A4F;">📐</div><div class="rc-body"><div class="rc-name">Organic Chemistry Tutor</div><div class="rc-desc">The gold standard for worked examples. Walks through hundreds of practice problems step by step — calculus, algebra, trig, chemistry equations. Also covers physics. Invaluable.</div></div><span class="rc-tag tag-all">All subjects</span></div></a>
+<a href="https://www.youtube.com/@khanacademy" target="_blank" class="rcard"><div class="rcard-inner"><div class="rc-badge" style="background:#EAF3EC; color:#2D6A4F;">🏫</div><div class="rc-body"><div class="rc-name">Khan Academy</div><div class="rc-desc">Full structured courses in calculus, linear algebra, statistics, and more. Progress tracking, practice questions, and a clean interface. Best starting point if you're learning a topic completely from scratch.</div></div><span class="rc-tag tag-all">Structured</span></div></a>
+<a href="https://www.youtube.com/@blackpenredpen" target="_blank" class="rcard"><div class="rcard-inner"><div class="rc-badge" style="background:#EAF3EC; color:#2D6A4F;">✏</div><div class="rc-body"><div class="rc-name">BlackPenRedPen</div><div class="rc-desc">Chaotic energy but incredibly effective. Solves calculus problems rapid-fire with commentary that sticks in your head. Particularly good for tricky integrals and derivatives.</div></div><span class="rc-tag tag-all">Practice</span></div></a>
+</div><p class="grade-more"><a href="#hs-textbooks">See the Grade 12 books</a> · <a href="requirements.html">Check university requirements</a></p></div>
+<div class="section-block"><div class="section-head"><h2>First year university</h2></div><p class="grade-intro">Calculus, statics and the first engineering courses.</p><div class="resource-grid">
+<a href="https://www.youtube.com/@1234jhanson" target="_blank" class="rcard"><div class="rcard-inner"><div class="rc-badge" style="background:#EAF3EC; color:#2D6A4F;">👨‍🏫</div><div class="rc-body"><div class="rc-name">Jeff Hanson ⭐ Start here</div><div class="rc-desc">Engineering professor at Texas Tech who uploads complete lectures for Statics, Dynamics, Mechanics of Materials, and Thermodynamics. Widely considered the best free resource for first- and second-year mech/civil engineering.</div></div><span class="rc-tag tag-mech">Full lectures</span></div></a>
+<a href="https://www.youtube.com/@3blue1brown" target="_blank" class="rcard"><div class="rcard-inner"><div class="rc-badge" style="background:#EAF3EC; color:#2D6A4F;">🎨</div><div class="rc-body"><div class="rc-name">3Blue1Brown</div><div class="rc-desc">Grant Sanderson uses stunning visual animations to explain calculus, linear algebra, and differential equations. Not for cramming — for building real intuition about why math works.</div></div><span class="rc-tag tag-all">Intuition</span></div></a>
+<a href="https://www.youtube.com/@learncheme" target="_blank" class="rcard"><div class="rcard-inner"><div class="rc-badge" style="background:#EEEDFE; color:#534AB7;">⚙</div><div class="rc-body"><div class="rc-name">LearnChemE</div><div class="rc-desc">Backed by professors at the University of Colorado Boulder. Covers thermodynamics, fluid mechanics, mass transfer, reactor design, and process control with screencasts and simulations.</div></div><span class="rc-tag tag-chem">Chem Eng</span></div></a>
+<a href="https://www.youtube.com/@TheEfficientEngineer" target="_blank" class="rcard"><div class="rcard-inner"><div class="rc-badge" style="background:#EAF3EC; color:#2D6A4F;">⚙</div><div class="rc-body"><div class="rc-name">The Efficient Engineer</div><div class="rc-desc">Crisp, no-nonsense videos on stress analysis, material selection, and mechanical design. One of the clearest channels for core mech concepts — concise and well-produced.</div></div><span class="rc-tag tag-mech">Mech</span></div></a>
+<a href="https://ocw.mit.edu" target="_blank" class="rcard"><div class="rcard-inner"><div class="rc-badge" style="background:#E6F1FB; color:#185FA5;">🎓</div><div class="rc-body"><div class="rc-name">MIT OpenCourseWare</div><div class="rc-desc">Full university lectures from MIT in mechanical, electrical, civil, chemical, and software engineering. Completely free — same content as the actual MIT courses. Use the YouTube channel or the website.</div></div><span class="rc-tag tag-all">All branches</span></div></a>
+</div><p class="grade-more"><a href="#uni-textbooks">See the university textbooks</a></p></div>
+</div>
+
 <footer>
   <span>Engineering Decoded — built by a student, for students.</span>
   <span>Toronto, Ontario</span>
@@ -484,6 +534,19 @@
     btn.addEventListener('click', function () { set(!links.classList.contains('open')); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
     links.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
+  })();
+</script>
+<script>
+  (function () {
+    var all = document.getElementById('all'), grade = document.getElementById('by-grade'), pills = document.querySelector('.section-nav'), tabs = document.querySelectorAll('.tab');
+    function show() {
+      var byGrade = location.hash === '#by-grade';
+      all.hidden = byGrade; pills.hidden = byGrade; grade.hidden = !byGrade;
+      tabs[0].classList.toggle('active', !byGrade); tabs[1].classList.toggle('active', byGrade);
+      var target = !byGrade && location.hash.length > 1 && location.hash !== '#all' && document.getElementById(location.hash.slice(1));
+      if (target) target.scrollIntoView();
+    }
+    window.addEventListener('hashchange', show); show();
   })();
 </script>
 </body>
