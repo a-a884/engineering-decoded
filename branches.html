@@ -629,5 +629,11 @@
     links.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
   })();
 </script>
+<script>
+  (function () {
+    var id = location.hash.slice(1), card = id && document.getElementById(id);
+    if (card && card.classList.contains('branch-card')) openBranch(id);
+  })();
+</script>
 </body>
 </html>
